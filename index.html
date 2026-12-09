@@ -182,17 +182,30 @@ section{scroll-margin-top:25px}
 .photo-open{overflow:hidden}
 
 /* ===== vídeos de apresentações ===== */
-.show-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:30px 0;align-items:start}
-.show-window{--frame:#b6a1e8;padding:0;border:4px solid var(--frame);border-radius:23px;overflow:hidden;background:#fffaf2;color:var(--purple);text-align:left;font:inherit;cursor:pointer;box-shadow:0 7px 0 #28205c0b;transition:transform .2s;min-width:0}
+.show-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:30px 0 0;align-items:stretch}
+.show-window{--frame:#b6a1e8;padding:0;border:4px solid var(--frame);border-radius:23px;overflow:hidden;background:#fffaf2;color:var(--purple);text-align:left;font:inherit;cursor:pointer;box-shadow:0 7px 0 #28205c0b;transition:transform .2s;min-width:0;display:flex;flex-direction:column;height:100%;width:100%}
 .show-window:nth-child(3n+2){--frame:#ffd54e}.show-window:nth-child(3n){--frame:#f2a8cd}
 .show-window:hover{transform:translateY(-4px)}
-.show-window-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;background:var(--frame);font-size:.7rem;font-weight:700}
-.show-thumb{display:block;position:relative;background:#e9ddff}
-.show-thumb img{display:block;width:100%;height:100%;object-fit:contain}
-.show-play{position:absolute;inset:0;margin:auto;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:#493078e8;color:#fff;font-size:1.4rem;box-shadow:0 3px 16px #0004}
-.show-caption{display:block;padding:15px}
+.show-window-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;background:var(--frame);font-size:.7rem;font-weight:700;flex-shrink:0}
+.show-thumb{display:block;position:relative;height:240px;flex:0 0 240px;overflow:hidden;background:#e9ddff}
+.show-thumb-blur{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;filter:blur(16px) saturate(1.25);transform:scale(1.3);opacity:.9}
+.show-thumb-main{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain}
+.show-play{position:absolute;inset:0;margin:auto;z-index:2;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:#493078e8;color:#fff;font-size:1.4rem;box-shadow:0 3px 16px #0004}
+.show-caption{display:flex;flex-direction:column;flex:1;padding:15px;min-height:118px}
 .show-caption b{display:flex;justify-content:space-between;gap:12px;font-size:.92rem;font-weight:700}
 .show-caption small{display:block;margin-top:6px;font-size:.82rem;font-weight:400;color:#5d5470;line-height:1.5}
+.show-more-wrap{display:flex;justify-content:center;margin:26px 0 6px}
+.show-more-toggle{display:inline-flex;align-items:center;gap:14px;background:transparent;border:0;cursor:pointer;color:var(--purple);font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.05rem;padding:8px 10px;min-height:56px}
+.show-more-icon{display:grid;place-items:center;width:52px;height:52px;flex-shrink:0;border-radius:50%;background:var(--purple-2);color:#fff;font-size:2rem;line-height:1;padding-bottom:4px;box-shadow:0 5px 14px #28205c30;transition:transform .2s,background .2s}
+.show-more-toggle:hover .show-more-icon{transform:scale(1.08);background:#5b3f96}
+@media(max-width:850px){
+  .show-thumb{height:230px;flex-basis:230px}
+  .show-caption{min-height:132px}
+}
+@media(max-width:520px){
+  .show-thumb{height:240px;flex-basis:240px}
+  .show-caption{min-height:112px}
+}
 .show-dialog{margin:auto;width:min(960px,94vw);max-height:94dvh;padding:16px;border:0;border-radius:24px;background:#fffaf2;color:var(--purple);overflow:auto}
 .show-dialog::backdrop{background:#171027df}
 .show-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:14px}
@@ -493,7 +506,7 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
     </div>
     <div class="character-grid">
       <article class="character-card" style="--card-color:#fff0b4"><span class="character-star" aria-hidden="true">✦</span><div class="character-sprite" role="img" aria-label="Tonzinho" style="background-position:0% 0%"></div><h3>Tonzinho</h3><p>O amigo alegre que une a turma.</p></article>
-      <article class="character-card" style="--card-color:#ccefff"><span class="character-star" aria-hidden="true">✦</span><div class="character-sprite" role="img" aria-label="Ravi" style="background-position:33.333% 0%"></div><h3>Ravi</h3><p>Curioso, sonha com as estrelas.</p></article>
+      <article class="character-card" style="--card-color:#ccefff"><span class="character-star" aria-hidden="true">✦</span><div class="character-sprite" role="img" aria-label="Ravizinho" style="background-position:33.333% 0%"></div><h3>Ravizinho</h3><p>Curioso, sonha com as estrelas.</p></article>
       <article class="character-card" style="--card-color:#ffe0eb"><span class="character-star" aria-hidden="true">✦</span><div class="character-sprite" role="img" aria-label="Nina Catarina" style="background-position:66.666% 0%"></div><h3>Nina Catarina</h3><p>Doce e cheia de imaginação.</p></article>
       <article class="character-card" style="--card-color:#e9ddff"><span class="character-star" aria-hidden="true">✦</span><div class="character-sprite" role="img" aria-label="Lua" style="background-position:100% 0%"></div><h3>Lua</h3><p>Adora explorar e brincar.</p></article>
       <article class="character-card" style="--card-color:#def2b7"><span class="character-star" aria-hidden="true">✦</span><div class="character-sprite" role="img" aria-label="Dudu" style="background-position:0% 100%"></div><h3>Dudu</h3><p>Mostra que todos podem participar.</p></article>
@@ -610,6 +623,12 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   <h3 style="margin-top:56px;font-size:1.7rem">Vídeos das apresentações</h3>
   <p style="margin-top:10px;color:var(--muted)">Registros de apresentações do projeto — toque em um vídeo para assistir.</p>
   <div class="show-grid" id="show-grid"></div>
+  <div class="show-more-wrap">
+    <button type="button" class="show-more-toggle" id="show-more-toggle" aria-expanded="false" aria-controls="show-grid">
+      <span class="show-more-icon" id="show-more-icon" aria-hidden="true">+</span>
+      <span id="show-more-label">Ver mais vídeos</span>
+    </button>
+  </div>
 </section>
 
 <!-- ================= GALERIA ================= -->
@@ -936,9 +955,12 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
     vid.addEventListener('play', function(){ cover.classList.add('gone'); });
   });
 
-  /* grade de vídeos das apresentações: arquivos próprios do site (assets/),
-     cada cartão com a proporção real do vídeo — horizontal ou vertical —
-     para a capa e o player mostrarem o quadro inteiro, sem cortar */
+  /* grade de vídeos das apresentações: arquivos próprios do site (assets/).
+     Todos os cartões têm o mesmo tamanho: palco de altura fixa, com a capa
+     inteira (contain) sobre um fundo desfocado da própria capa ampliada.
+     O player continua mostrando o quadro inteiro, sem cortar. Só os 3
+     primeiros aparecem de início; os demais ficam recolhidos atrás do
+     botão "Ver mais vídeos". */
   var SHOWS = [
     {file:1, ratio:'1024 / 576', title:'Oficina com as cartilhas', desc:'As crianças recebem as cartilhas do projeto e pintam junto com a turma.'},
     {file:2, ratio:'576 / 1024', title:'Música e participação', desc:'As crianças dançam e participam do show do começo ao fim.'},
@@ -952,13 +974,14 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   var showVideo = showModal.querySelector('video');
   var showTitle = document.getElementById('show-dialog-title');
   var showTrigger = null;
-  SHOWS.forEach(function(show){
+  SHOWS.forEach(function(show, idx){
     var n = show.file;
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'show-window';
     b.setAttribute('aria-label','Assistir ao vídeo: ' + show.title);
+    if(idx >= 3){ b.classList.add('show-extra'); b.hidden = true; }
     b.innerHTML = '<span class="show-window-bar" aria-hidden="true">● ● ● <span>Turma do Tonzinho</span>✦</span>'
-      + '<span class="show-thumb" style="aspect-ratio:' + show.ratio + '"><img src="apresentacao-'+n+'.jpg" loading="lazy" alt=""><span class="show-play" aria-hidden="true">▶</span></span>'
+      + '<span class="show-thumb"><img class="show-thumb-blur" src="apresentacao-'+n+'.jpg" loading="lazy" alt="" aria-hidden="true"><img class="show-thumb-main" src="apresentacao-'+n+'.jpg" loading="lazy" alt=""><span class="show-play" aria-hidden="true">▶</span></span>'
       + '<span class="show-caption"><b>' + show.title + ' <span aria-hidden="true">↗</span></b><small>' + show.desc + '</small></span>';
     b.addEventListener('click', function(){
       showTrigger = b;
@@ -970,6 +993,19 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
       showVideo.play().catch(function(){});
     });
     showGrid.appendChild(b);
+  });
+  /* botão "Ver mais vídeos": expande/recolhe os 3 últimos cartões */
+  var showToggle = document.getElementById('show-more-toggle');
+  var showMoreIcon = document.getElementById('show-more-icon');
+  var showMoreLabel = document.getElementById('show-more-label');
+  var extraCards = Array.prototype.slice.call(showGrid.querySelectorAll('.show-extra'));
+  showToggle.addEventListener('click', function(){
+    var expanded = showToggle.getAttribute('aria-expanded') === 'true';
+    var next = !expanded;
+    showToggle.setAttribute('aria-expanded', String(next));
+    extraCards.forEach(function(card){ card.hidden = !next; });
+    showMoreIcon.textContent = next ? '−' : '+';
+    showMoreLabel.textContent = next ? 'Ver menos' : 'Ver mais vídeos';
   });
   showModal.querySelector('.show-close').addEventListener('click', function(){ showModal.close(); });
   showModal.addEventListener('click', function(e){ if(e.target === showModal) showModal.close(); });
