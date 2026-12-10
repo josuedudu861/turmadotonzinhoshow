@@ -45,8 +45,8 @@ section{scroll-margin-top:25px}
 .header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--purple),#a64191 22%,var(--pink) 42%,var(--yellow) 50%,var(--pink) 58%,#a64191 78%,var(--purple))}
 .logo-image{display:block;width:185px;line-height:0}
 .logo-image img{display:block;width:100%;height:auto}
-.header nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 8px;font-size:.88rem;font-weight:600;color:#fff}
-.header nav>a:not(.button){padding:9px 13px;border-radius:999px;color:#fff;transition:background .2s,color .2s,transform .2s}
+.header nav{display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:4px 5px;font-size:.84rem;font-weight:600;color:#fff}
+.header nav>a:not(.button){padding:8px 9px;border-radius:999px;color:#fff;white-space:nowrap;transition:background .2s,color .2s,transform .2s}
 .header nav>a:not(.button):hover{background:var(--yellow);color:var(--purple);transform:translateY(-1px)}
 .header nav>a:not(.button):focus-visible{background:var(--yellow);color:var(--purple)}
 .header .button.small{box-shadow:0 3px 12px rgba(40,32,92,.30)}
@@ -73,9 +73,13 @@ section{scroll-margin-top:25px}
 .eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.14em;line-height:1.8;margin-bottom:20px;text-transform:uppercase}
 .eyebrow span{display:inline-block;background:var(--yellow);width:7px;height:7px;border-radius:50%;margin-right:7px}
 .eyebrow.purple{color:#7964a7}
-.hero h1{font-size:clamp(2.3rem,5vw,4rem);font-weight:500;line-height:1.05;letter-spacing:-.02em}
+.hero h1{font-size:clamp(2.3rem,5vw,4rem);font-weight:500;line-height:1.05;letter-spacing:-.02em;max-width:660px;margin-left:auto;margin-right:auto;text-wrap:balance}
 .hero h1 em{color:var(--yellow)}
-.hero-description{max-width:640px;margin:22px auto 26px;color:#e1ddec;font-size:1.05rem;line-height:1.7}
+.hero-description{max-width:600px;margin:0 auto;color:#e1ddec;font-size:1.05rem;line-height:1.7}
+.hero-highlight{font-family:'Fredoka',sans-serif;color:var(--yellow);font-weight:600;font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.25;letter-spacing:-.01em;margin:20px auto 0}
+.hero-highlight + .hero-description{margin-top:24px}
+.hero-description + .hero-description{margin-top:16px}
+.hero-closing{max-width:600px;margin:22px auto 28px;color:#fff;font-size:1.08rem;line-height:1.7;font-weight:500;text-wrap:balance}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 .hero-note{font-size:.82rem;margin-top:22px;color:#e3dff0;display:flex;gap:10px;align-items:center;justify-content:center}
 .hero-note span{font-size:1.7rem;color:var(--pink)}
@@ -83,9 +87,9 @@ section{scroll-margin-top:25px}
 .hero-bottom>span:nth-child(even){color:var(--pink);font-size:1.15rem}
 /* hero proporcional no desktop (celular permanece como está) */
 @media(min-width:1024px){
-  .hero-inner{max-width:780px;padding:44px 32px 4px;gap:28px}
-  .hero h1{font-size:clamp(2.4rem,3.4vw,3.1rem);line-height:1.12}
-  .hero-description{max-width:600px;margin:18px auto 24px;font-size:1rem}
+  .hero-inner{max-width:760px;padding:44px 32px 4px;gap:28px}
+  .hero h1{font-size:clamp(2.35rem,3.2vw,3rem);line-height:1.12}
+  .hero-description{max-width:580px;font-size:1rem}
   .hero-note{margin-top:20px}
   .hero-bottom{padding:16px 30px 20px}
 }
@@ -104,10 +108,10 @@ section{scroll-margin-top:25px}
 .project-intro{max-width:860px;margin:0 auto;text-align:center}
 .project-intro h2{color:#49317b;margin-bottom:22px}
 .project-intro p{line-height:1.85;color:#4c4763;font-size:1.02rem}
-.participation-quote{margin:44px auto 0;max-width:1110px;padding:30px;background:var(--purple-2);color:#fff;border-radius:28px;display:flex;align-items:center;gap:26px;text-align:center}
-.participation-quote p{font-family:'Fredoka',sans-serif;font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.4;flex:1}
+.participation-quote{margin:44px auto 0;max-width:1110px;padding:34px 44px;background:var(--purple-2);color:#fff;border-radius:28px;display:flex;align-items:center;justify-content:space-between;gap:26px;text-align:center}
+.participation-quote p{font-family:'Fredoka',sans-serif;font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.4;flex:1;min-width:0}
 .participation-quote strong{display:block;color:#ffda50;font-weight:500;margin-top:8px}
-.participation-quote>span{font-size:40px;color:#f7a5cd}
+.participation-quote>span{color:var(--pink);font-size:1.6rem;flex:none}
 
 /* ===== personagens ===== */
 .character-section{background:radial-gradient(circle at 5% 15%,#fff1b5 0 35px,transparent 36px),radial-gradient(circle at 96% 70%,#f9ddec 0 65px,transparent 66px),#fffdf6}
@@ -132,7 +136,7 @@ section{scroll-margin-top:25px}
 
 /* ===== o projeto ===== */
 .project-section{background:#fff8e9;border-radius:48px}
-.project-heading{text-align:center;max-width:760px;margin:0 auto 40px}
+.project-heading{max-width:1080px;margin:0 auto 40px;text-align:center}
 .project-heading h2{color:var(--purple-2)}
 .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .project-card{padding:28px 26px;border:3px solid #fff;border-radius:28px;box-shadow:0 7px 0 #28205c0b;min-width:0}
@@ -449,6 +453,9 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
 /* ===== responsivo ===== */
 @media(max-width:1000px){
   .header{padding:12px 24px 14px}
+  .header nav{justify-content:flex-start;width:100%;overflow-x:auto;padding:4px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .header nav::-webkit-scrollbar{display:none}
+  .header nav>a{flex-shrink:0}
   .moment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .hero-inner{padding:30px 28px 4px}
 }
@@ -468,7 +475,7 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   .hero-inner{grid-template-columns:1fr;padding:30px 20px 6px;gap:0}
   .hero .eyebrow{margin-bottom:14px}
   .hero h1{font-size:clamp(1.85rem,8vw,2.4rem);line-height:1.13}
-  .hero-description{margin:16px auto 22px;font-size:1rem;line-height:1.75}
+  .hero-description{font-size:1rem;line-height:1.75}
   .hero-note{margin-top:20px}
   .hero-bottom{gap:8px 18px;font-size:.75rem;padding:14px 16px 18px}
   .hero-bottom>span:nth-child(even){display:none}
@@ -479,7 +486,7 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   .character-card,.character-card:nth-child(5){grid-column:auto}
   .character-card:last-child{grid-column:1/-1;width:calc(50% - 9px);justify-self:center}
   .character-card h3{font-size:1.35rem}
-  .participation-quote{padding:26px 18px}
+  .participation-quote{padding:26px 18px;gap:0}
   .participation-quote>span{display:none}
   .moment-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .moment img{height:170px}
@@ -554,8 +561,11 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   <div class="hero-inner">
     <div class="hero-copy">
       <p class="eyebrow"><span></span> Pequenos momentos. Grandes descobertas.</p>
-      <h1>Música, cultura e aprendizagem para a <em>primeira infância</em></h1>
-      <p class="hero-description">A Turma do Tonzinho é um projeto cultural e educativo que leva música autoral, personagens, histórias e oficinas para crianças da primeira infância — em creches, escolas e espaços culturais. Aqui, a criança não fica apenas assistindo: ela canta, toca, pinta, brinca, cria e participa.</p>
+      <h1>Educação, literatura e aprendizagem lúdica na infância</h1>
+      <p class="hero-highlight">Projeto Pedagógico Infantil</p>
+      <p class="hero-description">A Turma do Tonzinho é um projeto pedagógico voltado a crianças de 4 a 10 anos, da Educação Infantil aos anos iniciais do Ensino Fundamental.</p>
+      <p class="hero-description">Por meio dos Gibis Pedagógicos autorais, promove experiências educativas, utilizando a música, os fantoches, a pintura e as brincadeiras como recursos auxiliares de ensino e aprendizagem.</p>
+      <p class="hero-closing">Aqui, a criança lê, aprende, canta, brinca, cria e participa.</p>
       <div class="hero-actions">
         <a class="button" href="#projeto">Conheça o projeto <span aria-hidden="true">↗</span></a>
         <a class="button ghost" href="#apresentacoes">Ver apresentações e formatos</a>
