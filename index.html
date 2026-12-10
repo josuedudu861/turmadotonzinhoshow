@@ -141,13 +141,13 @@ section{scroll-margin-top:25px}
 .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .project-card{padding:28px 26px;border:3px solid #fff;border-radius:28px;box-shadow:0 7px 0 #28205c0b;min-width:0}
 .project-card h3{font-size:1.5rem;color:var(--purple);margin-bottom:14px;display:flex;align-items:center;gap:12px}
-.project-card h3 .p-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#ffffffaa;font-size:1.5rem;flex-shrink:0}
+.project-card h3 .p-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--icon-bg,#7b4bc4);color:#fff;box-shadow:0 4px 10px #28205c26;flex-shrink:0}
 .project-card p{font-size:.97rem;line-height:1.75}
 .project-card ul{margin:10px 0 0;padding-left:20px;line-height:1.8;font-size:.97rem}
 .pc-yellow{background:#fff0b4}.pc-blue{background:#ccefff}.pc-pink{background:#ffe0eb}.pc-lilac{background:#e9ddff}.pc-green{background:#dfefb7}.pc-peach{background:#ffe4b8}
 .idea-block{background:#fff;border:3px solid #fff;border-radius:28px;box-shadow:0 7px 0 #28205c0b;padding:30px 30px 26px;margin-bottom:22px}
 .idea-block h3{font-size:1.5rem;color:var(--purple);margin-bottom:16px;display:flex;align-items:center;gap:12px}
-.idea-block h3 .p-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff0b4;font-size:1.5rem;flex-shrink:0}
+.idea-block h3 .p-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--icon-bg,#7b4bc4);color:#fff;box-shadow:0 4px 10px #28205c26;flex-shrink:0}
 .idea-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 32px}
 .idea-list li{position:relative;padding-left:22px;line-height:1.7;font-size:.97rem}
 .idea-list li::before{content:"";position:absolute;left:0;top:.52em;width:10px;height:10px;border-radius:50%;background:#f2b705}
@@ -160,7 +160,7 @@ section{scroll-margin-top:25px}
 .format-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
 .format-card{display:flex;flex-direction:column;padding:26px 24px;border-radius:25px;border:2px solid #fff;box-shadow:0 7px 0 #28205c0a;background:var(--format-color);min-width:0}
 .format-show{--format-color:#ffe995}.format-musica{--format-color:#cdeef8}.format-arte{--format-color:#fbd8e9}.format-brincar{--format-color:#dfefb7}
-.format-icon{font-size:34px;line-height:1;width:60px;height:60px;display:grid;place-items:center;background:#ffffff99;border-radius:18px;margin-bottom:18px}
+.format-icon{line-height:1;width:60px;height:60px;display:grid;place-items:center;background:var(--icon-bg,#7b4bc4);color:#fff;box-shadow:0 4px 10px #28205c26;border-radius:18px;margin-bottom:18px}
 .format-card h3{font-size:1.5rem;margin-bottom:12px}
 .format-card>p{font-size:.95rem;line-height:1.65}
 .ficha{list-style:none;margin:18px 0 0;padding:14px 0 0;border-top:1px solid #28205c25;font-size:.9rem;line-height:1.6}
@@ -526,6 +526,56 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+/* ===== polimento tipográfico profissional (mesma escala e ritmo em toda a página) ===== */
+h1,h2,h3,h4{text-wrap:balance}
+.section p,.partnership p,.final-cta p{text-wrap:pretty}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;line-height:1.5;margin-bottom:16px}
+.hero .eyebrow{margin-bottom:16px}
+.folia-hero .eyebrow{margin-bottom:16px}
+.p-icon svg{width:26px;height:26px;display:block}
+.format-icon svg{width:30px;height:30px;display:block}
+.library-filters button svg{width:26px;height:26px;display:block}
+/* linha decorativa curta, na cor de destaque da seção, sob cada título principal */
+.character-heading h2::after,.project-intro h2::after,.project-heading h2::after,#apresentacoes>h2::after,.section-heading h2::after,.library-heading h2::after,.folia-heading h2::after,.folia-hero h2::after,.faq h2::after,.founder-copy h2::after,.partnership h2::after,.final-cta h2::after{content:"";display:block;width:64px;height:5px;border-radius:99px;background:var(--bar,#ffc72c);margin:18px auto 0}
+.character-section{--bar:#e2549a}
+section[aria-labelledby="oque-e-title"]{--bar:#7b4bc4}
+#projeto{--bar:#f2b705}
+#apresentacoes{--bar:#3aa7d6}
+#galeria{--bar:#e2549a}
+#cartilhas{--bar:#7cb342}
+#mini-folia{--bar:#e2549a}
+.social-proof{--bar:#3aa7d6}
+.faq{--bar:#7b4bc4}
+#idealizador{--bar:#f2b705}
+.partnership{--bar:#ffc72c}
+.final-cta{--bar:#ffc72c}
+/* cabeçalhos de seção centralizados no mesmo eixo (título, subtítulo e texto) */
+.section-heading{flex-direction:column;align-items:center;text-align:center;gap:18px}
+.section-heading>p{max-width:640px;padding-bottom:0}
+.library-heading{flex-direction:column;align-items:center;text-align:center;gap:16px}
+.library-heading>p{max-width:640px}
+#apresentacoes>.eyebrow,#apresentacoes>h2,#apresentacoes>p,#apresentacoes>h3,#apresentacoes>h3+p{text-align:center}
+#apresentacoes>p{margin-left:auto;margin-right:auto}
+#apresentacoes>h3+p{max-width:620px;margin-left:auto;margin-right:auto}
+.collection-activities>h3,.collection-activities>p,.collection-more>h3{text-align:center}
+.collection-activities>p{margin-left:auto;margin-right:auto}
+.collection-features{justify-content:center}
+.collection-points{margin-left:auto;margin-right:auto}
+.library-filters{margin-left:auto;margin-right:auto}
+#cartilhas>div:has(>.button){text-align:center}
+.faq h2,.faq-sub{text-align:center}
+.founder-copy>.eyebrow,.founder-fullname,.founder-copy>h2,.founder-role{text-align:center}
+.partnership>div:first-child>.eyebrow,.partnership h2{text-align:center}
+.folia-hero-text>.eyebrow,.folia-hero-text>h2,.folia-hero-text>.folia-sub{text-align:center}
+/* medida de leitura e ritmo dos parágrafos */
+.project-intro{max-width:700px}
+.project-intro p{line-height:1.75}
+.project-intro p+p{margin-top:18px}
+.character-heading{max-width:700px}
+.character-heading>p:last-child{line-height:1.7}
+.hero-description,.hero-closing,.final-cta p,.inclusion-note p,.collection-goal,.folia-cta p{text-wrap:balance}
+.project-card p,.founder-copy>p,.founder-biography p,.faq-list details p{line-height:1.7}
 </style>
 </head>
 <body>
@@ -618,39 +668,39 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
       <h2 id="projeto-title">O Projeto</h2>
     </div>
     <div class="idea-block">
-      <h3><span class="p-icon" aria-hidden="true">♫</span> A ideia do projeto</h3>
+      <h3><span class="p-icon" style="--icon-bg:#7b4bc4" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span> A ideia do projeto</h3>
       <ul class="idea-list">
         <li>Ação pedagógica interativa, com música autoral, fantoches e mediação do conteúdo, realizada onde a criança já está — prioritariamente nas unidades escolares públicas do Distrito Federal.</li>
-        <li>A banda executa as canções autorais ao vivo, e os personagens participam em cena como fantoches, interagindo com as crianças ao mesmo tempo em que a música acontece.</li>
+        <li>As canções autorais são executadas ao vivo, integradas à participação dos personagens em forma de fantoches, promovendo a interação com as crianças e tornando a experiência pedagógica lúdica, dinâmica e participativa.</li>
         <li>As canções falam de convivência, higiene, alimentação, rotina e valores, tratando a tradição oral como patrimônio cultural e estimulando a linguagem, a imaginação e a socialização.</li>
         <li>Distribuição orientada de Gibis Pedagógicos da Turma do Tonzinho, com mediação do conteúdo junto às crianças e aos educadores.</li>
-        <li>A coleção reúne 10 Gibis Pedagógicos autorais, direcionados ao resgate e à valorização das brincadeiras da infância (amarelinha, pular corda, esconde-esconde, etc.). Cada gibi inclui, ao final da história, atividades complementares em preto e branco, para a criança levar para casa e praticar, reforçando o conteúdo de forma lúdica.</li>
+        <li>A coleção inicial contempla cinco Gibis Pedagógicos autorais, direcionados ao resgate e à valorização das brincadeiras tradicionais da infância, como amarelinha, pular corda e esconde-esconde. Cada gibi inclui, ao final da história, atividades pedagógicas complementares em preto e branco, permitindo que a criança continue aprendendo e brincando em casa, com a participação da família.</li>
         <li>Na Turma do Tonzinho, os conflitos se resolvem com diálogo, as diferenças são respeitadas e todos têm protagonismo. O humor nasce das situações e das descobertas: a criança ri com o personagem, nunca do personagem.</li>
       </ul>
     </div>
     <div class="project-grid">
       <article class="project-card pc-yellow">
-        <h3><span class="p-icon" aria-hidden="true">◎</span> Objetivo</h3>
+        <h3><span class="p-icon" style="--icon-bg:#1f8ac0" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> Objetivo</h3>
         <p>Promover o acesso de crianças de 4 a 10 anos à música, à cultura popular brasileira e à aprendizagem lúdica, por meio de um projeto pedagógico, cultural e social, com ações pedagógicas interativas, brincadeiras e materiais pedagógicos autorais — como os Gibis Pedagógicos da Turma do Tonzinho.</p>
       </article>
       <article class="project-card pc-blue">
-        <h3><span class="p-icon" aria-hidden="true">✦</span> Justificativa</h3>
+        <h3><span class="p-icon" style="--icon-bg:#db3d7e" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span> Justificativa</h3>
         <p>A primeira infância é a fase em que a criança constrói linguagem, vínculos, imaginação e repertório cultural. Nem todas as crianças, porém, têm acesso regular a apresentações culturais e a experiências artísticas pensadas para a sua idade. A Turma do Tonzinho leva essa experiência até onde a criança já está — a creche, a escola e o espaço cultural — com conteúdo autoral, participativo e adequado à faixa etária.</p>
       </article>
       <article class="project-card pc-pink">
-        <h3><span class="p-icon" aria-hidden="true">☺</span> Público-alvo</h3>
+        <h3><span class="p-icon" style="--icon-bg:#4c9a2a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span> Público-alvo</h3>
         <p>Crianças de 4 a 10 anos (Educação Infantil e anos iniciais do Ensino Fundamental), suas famílias e educadores, prioritariamente nas unidades escolares públicas do Distrito Federal.</p>
       </article>
       <article class="project-card pc-lilac">
-        <h3><span class="p-icon" aria-hidden="true">♫</span> Metodologia</h3>
-        <p>Ação pedagógica interativa, com música autoral, fantoches e mediação do conteúdo: a criança canta, participa e aprende junto com a banda ao vivo e os personagens. A experiência continua com a distribuição orientada de Gibis Pedagógicos da Turma do Tonzinho — uma coleção de 10 gibis autorais, direcionados ao resgate e à valorização das brincadeiras da infância (amarelinha, pular corda, esconde-esconde, etc.). Cada gibi inclui, ao final da história, atividades complementares em preto e branco, para a criança levar para casa e praticar, reforçando o conteúdo de forma lúdica.</p>
+        <h3><span class="p-icon" style="--icon-bg:#ef7d1a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span> Metodologia</h3>
+        <p>Ação pedagógica interativa, com música autoral, fantoches e mediação do conteúdo. As canções autorais são executadas ao vivo, integradas à participação dos personagens em forma de fantoches, promovendo a interação com as crianças e tornando a experiência pedagógica lúdica, dinâmica e participativa. A experiência continua com a distribuição orientada de Gibis Pedagógicos da Turma do Tonzinho. A coleção inicial contempla cinco Gibis Pedagógicos autorais, direcionados ao resgate e à valorização das brincadeiras tradicionais da infância, como amarelinha, pular corda e esconde-esconde. Cada gibi inclui, ao final da história, atividades pedagógicas complementares em preto e branco, permitindo que a criança continue aprendendo e brincando em casa, com a participação da família.</p>
       </article>
       <article class="project-card pc-green">
-        <h3><span class="p-icon" aria-hidden="true">⌂</span> Onde acontece</h3>
+        <h3><span class="p-icon" style="--icon-bg:#493078" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span> Onde acontece</h3>
         <p>Atendimento prioritário nas unidades escolares públicas do Distrito Federal, além de creches e espaços culturais parceiros.</p>
       </article>
       <article class="project-card pc-peach">
-        <h3><span class="p-icon" aria-hidden="true">❋</span> Impacto</h3>
+        <h3><span class="p-icon" style="--icon-bg:#f2b705;color:#493078" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg></span> Impacto</h3>
         <p>Mais de 3.000 crianças atendidas no total: cerca de 2.000 crianças atendidas através da emenda parlamentar e mais de 1.000 crianças atendidas com o projeto beneficente. Nova meta estimada: até 10.000 crianças, em 14 unidades escolares.</p>
       </article>
     </div>
@@ -664,7 +714,7 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   <p style="margin-top:16px;color:var(--muted);max-width:760px;line-height:1.75">Cada formato foi pensado para a primeira infância e pode ser realizado em creches, escolas e espaços culturais, dentro de projetos culturais, programações institucionais e ações de secretarias e parceiros. Assista aos vídeos e conheça como cada encontro acontece.</p>
   <div class="format-grid">
     <article class="format-card format-show">
-      <span class="format-icon" aria-hidden="true">♫</span>
+      <span class="format-icon" style="--icon-bg:#7b4bc4" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span>
       <h3>Apresentação Musical e Teatral com Fantoches</h3>
       <p>Apresentação interativa que integra música autoral ao vivo, teatro de fantoches e participação das crianças, proporcionando uma experiência cultural, educativa e divertida.</p>
       <ul class="ficha">
@@ -675,7 +725,7 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
       </ul>
     </article>
     <article class="format-card format-arte">
-      <span class="format-icon" aria-hidden="true">✿</span>
+      <span class="format-icon" style="--icon-bg:#db3d7e" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg></span>
       <h3>Atividades Lúdicas e Artísticas Complementares</h3>
       <p>Pintura facial infantil, pintura e colorir com os personagens da Turma do Tonzinho, estimulando a criatividade, a imaginação e a interação das crianças.</p>
       <ul class="ficha">
@@ -685,7 +735,7 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
       </ul>
     </article>
     <article class="format-card format-brincar">
-      <span class="format-icon" aria-hidden="true">☺</span>
+      <span class="format-icon" style="--icon-bg:#4c9a2a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg></span>
       <h3>Brincadeiras e recreação educativa</h3>
       <p>Dinâmicas em grupo, desafios e brincadeiras que estimulam socialização, expressão, movimento e convivência respeitosa.</p>
       <ul class="ficha">
@@ -748,8 +798,9 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
     <li>Atividades complementares</li>
   </ul>
   <ul class="collection-points">
-    <li>Coleção de 10 Gibis Pedagógicos autorais, direcionados ao resgate e à valorização das brincadeiras da infância (amarelinha, pular corda, esconde-esconde, etc.).</li>
-    <li>Cada gibi inclui, ao final da história, atividades complementares em preto e branco, para a criança levar para casa e praticar, reforçando o conteúdo de forma lúdica.</li>
+    <li>A coleção inicial contempla cinco Gibis Pedagógicos autorais, direcionados ao resgate e à valorização das brincadeiras tradicionais da infância, como amarelinha, pular corda e esconde-esconde.</li>
+    <li>Cada gibi inclui, ao final da história, atividades pedagógicas complementares em preto e branco, permitindo que a criança continue aprendendo e brincando em casa, com a participação da família.</li>
+    <li>A coleção poderá ser ampliada progressivamente, contemplando novas temáticas educacionais.</li>
     <li>Gibis desenhados à mão por cartunista, preservando a arte, o traço natural e a criação artística.</li>
     <li>Histórias desenvolvidas por faixa etária, tendo como referência a BNCC.</li>
     <li>Materiais que apoiam o trabalho pedagógico de educadores e escolas.</li>
@@ -758,9 +809,9 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
   <p class="collection-goal"><b>Objetivo da coleção:</b> apresentar, em formato de gibi, diferentes brincadeiras da infância, de forma lúdica, educativa e inclusiva.</p>
   <div style="margin-top:22px"><a class="button" href="#lista-materiais">Baixar materiais <span aria-hidden="true">↓</span></a></div>
   <div class="library-filters" role="group" aria-label="Filtrar materiais">
-    <button type="button" data-filter="all" aria-pressed="true"><i aria-hidden="true">✦</i><b>Todos</b><span>5 materiais</span></button>
-    <button type="button" data-filter="livro" aria-pressed="false"><i aria-hidden="true">▤</i><b>Livros</b><span>2 materiais</span></button>
-    <button type="button" data-filter="gibi" aria-pressed="false"><i aria-hidden="true">▦</i><b>Gibis</b><span>3 materiais</span></button>
+    <button type="button" data-filter="all" aria-pressed="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><b>Todos</b><span>5 materiais</span></button>
+    <button type="button" data-filter="livro" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><b>Livros</b><span>2 materiais</span></button>
+    <button type="button" data-filter="gibi" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3-3 3 3 0 0 0-3 3z"/></svg><b>Gibis</b><span>3 materiais</span></button>
   </div>
   <p class="sr-only" id="filter-status" role="status">5 materiais disponíveis</p>
   <div class="book-grid" id="lista-materiais">
@@ -797,7 +848,7 @@ footer>a.top-link{font-weight:700;font-size:.88rem;min-height:44px;display:inlin
     </div>
   </div>
   <p class="collection-closing">Ler, cantar, brincar, praticar e aprender.</p>
-  <section class="reading-tips"><span aria-hidden="true">✦</span><div><h3>Um momento para aprender juntos.</h3><p>Convide um adulto para acompanhar a leitura, separe os lápis de cor e deixe a curiosidade guiar a brincadeira. Ao final de cada gibi, as atividades convidam a continuar aprendendo — e a música ajuda a guardar tudo na memória!</p></div></section>
+  <section class="reading-tips"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" style="width:44px;height:44px;display:block"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg></span><div><h3>Um momento para aprender juntos.</h3><p>Convide um adulto para acompanhar a leitura, separe os lápis de cor e deixe a curiosidade guiar a brincadeira. Ao final de cada gibi, as atividades convidam a continuar aprendendo — e a música ajuda a guardar tudo na memória!</p></div></section>
 </section>
 
 <!-- ================= MINI FOLIA (5.5) ================= -->
