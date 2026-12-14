@@ -700,6 +700,19 @@ section[aria-labelledby="oque-e-title"]{--bar:#7b4bc4}
 .legacy-inclusion h3{color:var(--purple);font-size:1.5rem;margin-bottom:12px}
 .legacy-inclusion p{line-height:1.75;font-size:.97rem;color:#4c4763}
 .legacy-inclusion p+p{margin-top:12px;font-family:'Fredoka',sans-serif;font-weight:600;color:var(--purple-2)}
+.metas-card{position:relative;margin-top:22px;background:linear-gradient(160deg,#e3f4fd,#ccefff);border:3px solid #fff;border-radius:28px;box-shadow:0 7px 0 #28205c0b;padding:30px 32px 28px;min-width:0}
+.metas-badge{position:absolute;top:22px;right:24px;background:#1976d2;color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.08em;padding:6px 14px;border-radius:999px;box-shadow:0 4px 10px #1976d240}
+.metas-head{display:flex;align-items:center;gap:18px;padding-right:86px}
+.metas-icon{flex-shrink:0;width:64px;height:64px;display:grid;place-items:center}
+.metas-icon svg{width:64px;height:64px;display:block}
+.metas-head h3{font-size:1.6rem;line-height:1.25;color:var(--purple);border-left:2px solid #7cc4e8;padding-left:18px}
+.metas-intro{margin-top:16px;font-size:.99rem;line-height:1.75;color:#33304d;max-width:920px}
+.metas-list{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.metas-list li{position:relative;padding-left:34px;line-height:1.6;font-size:.97rem;color:#33304d;min-width:0}
+.metas-list li::before{content:"✓";position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;background:#1f8ac0;color:#fff;font-size:.82rem;font-weight:700;display:grid;place-items:center}
+.metas-closing{margin-top:20px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.08rem;line-height:1.55;color:var(--purple-2);max-width:920px}
+@media(max-width:850px){.metas-list{grid-template-columns:1fr}}
+@media(max-width:560px){.metas-card{padding:26px 22px 24px}.metas-badge{top:18px;right:18px}.metas-head{gap:14px;padding-right:72px}.metas-icon,.metas-icon svg{width:52px;height:52px}.metas-head h3{font-size:1.32rem;padding-left:14px}}
 .stages{margin-top:52px}
 .stages-title{text-align:center;font-size:clamp(1.5rem,3vw,1.9rem);color:var(--purple)}
 .stages-title::after{content:"";display:block;width:56px;height:5px;border-radius:99px;background:#3aa7d6;margin:14px auto 0}
@@ -871,6 +884,23 @@ section[aria-labelledby="oque-e-title"]{--bar:#7b4bc4}
         <p>O legado é estimular o gosto pela leitura, resgatar as brincadeiras tradicionais da infância e fortalecer os vínculos familiares: os materiais permanecem na escola e os Gibis entregues individualmente vão para casa com a família.</p>
       </article>
     </div>
+    <article class="metas-card">
+      <span class="metas-badge">NOVO</span>
+      <div class="metas-head">
+        <span class="metas-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="28" cy="36" r="24" fill="#fff"/><circle cx="28" cy="36" r="24" fill="none" stroke="#e2544e" stroke-width="7"/><circle cx="28" cy="36" r="13" fill="none" stroke="#e2544e" stroke-width="6"/><circle cx="28" cy="36" r="4.5" fill="#e2544e"/><path d="M30 34 52 12" stroke="#1f8ac0" stroke-width="5" stroke-linecap="round"/><path d="M40 10h14v14l-6.5-6.5L41 24l-6.5-6.5Z" fill="#1f8ac0"/></svg></span>
+        <h3>Metas de atendimento e expansão</h3>
+      </div>
+      <p class="metas-intro">A Turma do Tonzinho tem como meta ampliar progressivamente sua atuação nas creches e escolas públicas do Distrito Federal, democratizando o acesso à educação, à leitura, à música e à cultura.</p>
+      <ul class="metas-list">
+        <li>Ampliar o número de crianças e instituições beneficiadas.</li>
+        <li>Garantir a distribuição gratuita dos Gibis pedagógicos a todas as crianças contempladas.</li>
+        <li>Expandir a produção de conteúdos pedagógicos autorais e inclusivos.</li>
+        <li>Resgatar e valorizar as brincadeiras tradicionais da infância.</li>
+        <li>Fortalecer a integração entre escola, família e sociedade.</li>
+        <li>Contribuir para a redução das desigualdades de acesso aos recursos educacionais e culturais.</li>
+      </ul>
+      <p class="metas-closing">Nosso compromisso é proporcionar oportunidades de aprendizagem a cada criança, independentemente de sua condição socioeconômica.</p>
+    </article>
     <div class="project-legacy">
       <article class="legacy-card legacy-diff">
         <h3>Uma história, múltiplas formas de aprender</h3>
@@ -1240,7 +1270,7 @@ section[aria-labelledby="oque-e-title"]{--bar:#7b4bc4}
     <div class="contact-block" id="contato-institucional">
       <h3 style="margin-bottom:8px">Contato institucional</h3>
       <p>E-mail: fale com a equipe do projeto pelo botão “Falar sobre parceria”, aqui nesta página.</p>
-      <p>E-mail institucional: <a href="mailto:projetos@turmadotonzinho.com.br">projetos@turmadotonzinho.com.br</a></p>
+      <p>E-mail institucional: <a href="mailto:contato@turmadotonzinho.com.br">contato@turmadotonzinho.com.br</a></p>
       <p>Telefone/WhatsApp: atendimento institucional pelo mesmo canal de contato da página.</p>
       <p style="margin-top:12px">Downloads: a apresentação do projeto, o portfólio e os documentos institucionais são disponibilizados às instituições parceiras durante a conversa de parceria.</p>
     </div>
@@ -1291,7 +1321,7 @@ section[aria-labelledby="oque-e-title"]{--bar:#7b4bc4}
     </div>
     <div class="faq-cta-actions">
       <a class="button alt" href="#parcerias">Enviar Carta de Anuência / Interesse <span aria-hidden="true">↗</span></a>
-      <a class="button alt mail" href="mailto:projetos@turmadotonzinho.com.br">Contato Institucional: projetos@turmadotonzinho.com.br</a>
+      <a class="button alt mail" href="mailto:contato@turmadotonzinho.com.br">Contato Institucional: contato@turmadotonzinho.com.br</a>
     </div>
   </aside>
 </section>
